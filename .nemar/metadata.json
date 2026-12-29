@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MDD Patients and Healthy Controls EEG Data",
-  "description": "Resting-state (eyes-closed and eyes-open) and auditory oddball P300 task EEG recordings from patients with Major Depressive Disorder and healthy control participants. Data were recorded with a 19-channel 10-20 system at 256 Hz to support research on neurophysiological biomarkers of depression and on differences in attentional processing. This BIDS version was converted from the original figshare deposit.",
-  "methods_description": "EEG was recorded with a 19-channel monopolar system placed according to the International 10-20 system, referenced to linked ears (A1+A2), sampled at 256 Hz. Hardware filters were a 0.5 Hz high-pass, 70 Hz low-pass and 50 Hz notch, with impedances below 5 kΩ. Conditions were eyes-closed rest, eyes-open rest, and an auditory oddball task with 80% standard and 20% target tones, in which participants mentally counted the targets. Artifact-free segments were selected from longer recordings.",
+  "description": "This dataset contains EEG recordings from patients with Major Depressive Disorder (MDD) and healthy control participants. Recordings were made during eyes-closed rest, eyes-open rest, and an auditory oddball P300 task, using a 19-channel 10-20 system sampled at 256 Hz. It supports research on neurophysiological biomarkers of depression and on differences in attentional processing between clinical and healthy groups. This BIDS version is a conversion of the original figshare deposit.",
+  "methods_description": "EEG was recorded with a 19-channel monopolar system placed according to the International 10-20 system, referenced to linked ears (A1+A2), at 256 Hz. Hardware filters were a 0.5 Hz high-pass, a 70 Hz low-pass and a 50 Hz notch. Impedances were kept below 5 kΩ. Conditions were eyes-closed rest, eyes-open rest, and an auditory oddball P300 task with 80% standard and 20% target tones, where participants mentally counted the targets.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -21,7 +21,9 @@
       "term": "EEG"
     },
     {
-      "term": "Major Depressive Disorder"
+      "term": "Major Depressive Disorder",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003865"
     },
     {
       "term": "resting state"
@@ -33,7 +35,7 @@
       "term": "auditory oddball"
     },
     {
-      "term": "biomarkers"
+      "term": "healthy controls"
     }
   ],
   "related_identifiers": [
@@ -69,15 +71,15 @@
     "eeg"
   ],
   "sizes": [
-    "721 MB (601 files)"
+    "734 MB (169 files)"
   ],
   "formats": [
     ".edf",
     ".json",
+    ".jsonl",
     ".md",
     ".py",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "4ecc0395bd332116977d22ea075efa6d32438809f7d31324a231b74dbda1043a"
+  "source_hash": "53b135b5adbdf66b7070c6d987eba04ae73bb3aa5a4a57c1b0e2250c20189065"
 }
