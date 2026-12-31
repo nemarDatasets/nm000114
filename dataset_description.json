@@ -12,6 +12,13 @@
     "Aamir Saeed Malik"
   ],
   "Acknowledgements": "Pierre Guetschel updated the data to BIDS format.",
+  "EthicsApprovals": [
+    "Human ethics committee of the Hospital Universiti Sains Malaysia (HUSM), Kelantan, Malaysia (as stated in Mumtaz et al., 2017, https://doi.org/10.1371/journal.pone.0171409)"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1371/journal.pone.0171409",
+    "https://doi.org/10.1016/j.bspc.2016.07.006"
+  ],
   "GeneratedBy": [
     {
       "Name": "MNE-BIDS",
@@ -25,5 +32,5 @@
     }
   ],
   "DatasetDOI": "10.82901/nemar.nm000114",
-  "Version": "1.0.1"
+  "Version": "1.0.2"
 }
