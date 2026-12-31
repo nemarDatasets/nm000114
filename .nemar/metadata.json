@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MDD Patients and Healthy Controls EEG Data",
-  "description": "This dataset contains EEG recordings from patients with Major Depressive Disorder (MDD) and healthy control participants. Recordings were made during eyes-closed rest, eyes-open rest, and an auditory oddball P300 task, using a 19-channel 10-20 system sampled at 256 Hz. It supports research on neurophysiological biomarkers of depression and on differences in attentional processing between clinical and healthy groups. This BIDS version is a conversion of the original figshare deposit.",
-  "methods_description": "EEG was recorded with a 19-channel monopolar system placed according to the International 10-20 system, referenced to linked ears (A1+A2), at 256 Hz. Hardware filters were a 0.5 Hz high-pass, a 70 Hz low-pass and a 50 Hz notch. Impedances were kept below 5 kΩ. Conditions were eyes-closed rest, eyes-open rest, and an auditory oddball P300 task with 80% standard and 20% target tones, where participants mentally counted the targets.",
+  "description": "This dataset contains EEG recordings from 64 participants (34 patients with Major Depressive Disorder and 30 healthy controls), acquired during eyes-closed rest, eyes-open rest, and an oddball P300 task. It supports research on neurophysiological biomarkers of depression and on differences in brain activity and attentional processing between clinical and healthy populations. The data are a BIDS conversion of the original figshare deposit.",
+  "methods_description": "EEG was recorded with a 19-channel monopolar system placed according to the International 10-20 system, referenced to linked ears (A1+A2), at a 256 Hz sampling rate. Hardware filters were a 0.5 Hz high-pass, a 70 Hz low-pass and a 50 Hz notch. Electrode impedances were kept below 5 kΩ. Participants completed eyes-closed and eyes-open resting conditions and an oddball P300 task with frequent and target tones. Artifact-free segments were selected from longer recordings.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -32,7 +32,7 @@
       "term": "P300"
     },
     {
-      "term": "auditory oddball"
+      "term": "oddball task"
     },
     {
       "term": "healthy controls"
@@ -63,6 +63,11 @@
       "identifier": "10.21105/joss.01896",
       "identifier_type": "DOI",
       "relation_type": "References"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0171409",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -71,7 +76,7 @@
     "eeg"
   ],
   "sizes": [
-    "734 MB (169 files)"
+    "721 MB (166 files)"
   ],
   "formats": [
     ".edf",
@@ -81,5 +86,5 @@
     ".py",
     ".tsv"
   ],
-  "source_hash": "53b135b5adbdf66b7070c6d987eba04ae73bb3aa5a4a57c1b0e2250c20189065"
+  "source_hash": "44d22f18526b58ffd9ae04c25da34889fcba3fa4c4833e986fc97aed30173bd9"
 }
