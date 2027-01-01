@@ -1,3 +1,6 @@
+1.0.3 2026-12-31
+  - README: section on recordings that are identical under different labels. No recording changed.
+
 1.0.2 2026-12-31
   - Ethics approval and consent added to README and dataset_description.json, quoted from Mumtaz et al. (2017), https://doi.org/10.1371/journal.pone.0171409.
   - README: number of participants corrected to 64 (30 healthy controls, 34 MDD patients); note on the oddball task and filter as described in that paper. No recording changed.
