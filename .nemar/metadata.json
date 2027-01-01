@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MDD Patients and Healthy Controls EEG Data",
-  "description": "This dataset contains EEG recordings from 64 participants (34 patients with Major Depressive Disorder and 30 healthy controls), acquired during eyes-closed rest, eyes-open rest, and an oddball P300 task. It supports research on neurophysiological biomarkers of depression and on differences in brain activity and attentional processing between clinical and healthy populations. The data are a BIDS conversion of the original figshare deposit.",
-  "methods_description": "EEG was recorded with a 19-channel monopolar system placed according to the International 10-20 system, referenced to linked ears (A1+A2), at a 256 Hz sampling rate. Hardware filters were a 0.5 Hz high-pass, a 70 Hz low-pass and a 50 Hz notch. Electrode impedances were kept below 5 kΩ. Participants completed eyes-closed and eyes-open resting conditions and an oddball P300 task with frequent and target tones. Artifact-free segments were selected from longer recordings.",
+  "description": "This dataset contains EEG recordings from 64 participants (34 patients with Major Depressive Disorder and 30 healthy controls), collected to study differences in brain electrical activity between the two groups. Recordings were made with a 19-channel 10-20 system during eyes-closed rest, eyes-open rest, and an oddball P300 task. The data were converted to BIDS format and support research on neurophysiological biomarkers of depression and attentional processing.",
+  "methods_description": "EEG was recorded with a 19-channel monopolar system placed according to the International 10-20 system and referenced to linked ears (A1+A2), at a 256 Hz sampling rate. Hardware filters were a 0.5 Hz high-pass, a 70 Hz low-pass and a 50 Hz notch filter, and electrode impedances were kept below 5 kΩ. Three conditions were recorded: eyes-closed rest, eyes-open rest, and an oddball P300 task with 80% standard and 20% target stimuli. Artifact-free segments were selected from longer sessions.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -86,5 +86,5 @@
     ".py",
     ".tsv"
   ],
-  "source_hash": "44d22f18526b58ffd9ae04c25da34889fcba3fa4c4833e986fc97aed30173bd9"
+  "source_hash": "d1845eccb37b75225b7ff33474e5a99efdea78cf2f4b7f66914afe51e621c124"
 }
